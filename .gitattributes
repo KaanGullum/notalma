@@ -1,0 +1,4 @@
+*.swift text eol=lf
+*.plist text eol=lf
+Package.swift text eol=lf
+.gitignore text eol=lf
